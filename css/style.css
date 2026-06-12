@@ -506,12 +506,13 @@ ul, ol { list-style: none; }
   border-color: #DDE2EB;
 }
 
-.solution__art { aspect-ratio: 320 / 200; overflow: hidden; }
-.solution__art svg {
+.solution__art { aspect-ratio: 320 / 200; overflow: hidden; background: var(--charcoal); }
+.solution__art img {
   width: 100%; height: 100%;
+  object-fit: cover;
   transition: transform 0.45s var(--ease);
 }
-.solution:hover .solution__art svg { transform: scale(1.045); }
+.solution:hover .solution__art img { transform: scale(1.045); }
 
 .solution__body {
   padding: 24px 24px 28px;
@@ -586,9 +587,11 @@ ul, ol { list-style: none; }
 .about__copy .btn { margin-top: 14px; }
 
 .about__art { position: relative; }
-.about__svg {
+.about__img {
   width: 100%;
   height: auto;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
   border-radius: var(--radius-lg);
   box-shadow: 0 24px 64px rgba(11, 13, 18, 0.18);
 }

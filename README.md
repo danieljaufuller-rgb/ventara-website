@@ -19,6 +19,6 @@ No build command; output directory is the repo root.
 
 ## Notes
 
-- All imagery is generative code art (canvas + SVG) — no stock photography, no licensing constraints.
+- Hero is generative code art (canvas particle wave). Section imagery is AI-generated (Cloudflare Workers AI, FLUX-1-schnell) — no stock photography, no licensing constraints.
 - Vendor logos are rendered as styled wordmarks; swap for licensed vector logos before production.
 - Contact actions are `mailto:`/`tel:` links pending a forms decision.
