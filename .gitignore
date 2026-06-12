@@ -1,0 +1,4 @@
+.gstack/
+.wrangler/
+node_modules/
+.env*
